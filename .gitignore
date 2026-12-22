@@ -1,0 +1,33 @@
+# Entorno y secretos (nunca subir credenciales reales)
+.env
+.env.*
+!.env.example
+app_laravel/.env
+app_laravel/.env.*
+!app_laravel/.env.example
+
+# Dependencias y artefactos generados
+app_laravel/vendor/
+app_laravel/node_modules/
+app_laravel/public/build/
+app_laravel/public/hot
+app_laravel/public/storage
+
+# Base de datos local residual
+app_laravel/database/*.sqlite
+app_laravel/database/*.sqlite-journal
+
+# Logs, caché y archivos de sistema/IDE
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+app_laravel/storage/logs/*.log
+app_laravel/storage/framework/cache/data/*
+app_laravel/storage/framework/sessions/*
+app_laravel/storage/framework/views/*
+!app_laravel/storage/logs/.gitignore
+!app_laravel/storage/framework/cache/data/.gitignore
+!app_laravel/storage/framework/sessions/.gitignore
+!app_laravel/storage/framework/views/.gitignore
