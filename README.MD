@@ -51,7 +51,7 @@ En la operación diaria de **Botica «San Rafael»**, los errores de inventario 
 | :--- | :--- | :--- |
 | **Repositorio GitHub** | https://github.com/kevinalcon11/botique.git | Código fuente, scripts SQL, configuración Docker, `.gitignore` y documentación |
 | **Tablero Trello** | https://trello.com/invite/b/6b208bb8955b9af3840e0e5c/ATTI299b1a638afaf4eefaee4abca413cbca919C583C/botique | Seguimiento de Sprint 1 (H1–H4) y Sprint 2 (H5–H8), listas y flujo de trabajo |
-| **Video de Defensa** | https://youtu.be/Kdk9DHiHit0 | Sustentación individual (6–8 min), demo en vivo, cálculo manual y Scrum personal |
+| **Video de Defensa** | https://youtu.be/Kdk9DHiHit0 | Sustentación individual (14 min), demo en vivo, cálculo manual y Scrum personal |
 
 ---
 
